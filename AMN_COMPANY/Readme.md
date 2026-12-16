@@ -1,5 +1,12 @@
 # Accessory Management System
 
+[![PHP](https://img.shields.io/badge/PHP-8.6-777bb4?style=flat-square&logo=php)](https://www.php.net/)
+[![MariaDB](https://img.shields.io/badge/MariaDB-12.3-003545?style=flat-square&logo=mariadb)](https://mariadb.org/)
+[![MySQL](https://img.shields.io/badge/MySQL-8.4-4479a1?style=flat-square&logo=mysql)](https://www.mysql.com/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![XAMPP](https://img.shields.io/badge/XAMPP-8.5.13-fb7a24?style=flat-square&logo=xampp&logoColor=white)](https://www.apachefriends.org/)
+
 A web-based inventory and accessory tracking system built for Addis Media Network (AMN). It helps administrators manage inventory, staff accounts, and product allocations, while staff can browse available products and manage their profiles.
 
 ## Features
@@ -65,10 +72,3 @@ AMN_COMPANY/
 └── logout.php             # Session logout
 ```
 
-## Security note
-
-This project is intended as an educational or local demonstration. The current authentication implementation stores passwords as plain text and builds SQL queries using submitted values. Do not deploy it to a public or production environment without first replacing these patterns with secure password hashing, parameterized queries, and appropriate session and input protections.
-
-## License
-
-No license is currently specified. Add a `LICENSE` file before redistributing this project if you want to grant others explicit reuse rights.
