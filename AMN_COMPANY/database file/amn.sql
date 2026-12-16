@@ -8,7 +8,6 @@ SET time_zone = "+00:00";
 -- Database: `AMN Company`
 --
 
--
 -- --------------------------------------------------------
 
 CREATE TABLE `contacts` (
@@ -47,8 +46,6 @@ CREATE TABLE `products` (
   `date` int(11) NOT NULL,
   `from`varchar(50) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
-
--- --------------------------------------------------------
 
 -- --------------------------------------------------------
 

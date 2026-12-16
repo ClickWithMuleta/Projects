@@ -1,8 +1,12 @@
 # Projects
 
-A portfolio of software projects covering web-based management systems, Android development, desktop applications, and data structures.
+[![Java](https://img.shields.io/badge/Java-25%20LTS-ed8b00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![PHP](https://img.shields.io/badge/PHP-8.6-777bb4?style=flat-square&logo=php)](https://www.php.net/)
+[![C++](https://img.shields.io/badge/C%2B%2B-C%2B%2B26-00599c?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Android](https://img.shields.io/badge/Android-17-3ddc84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
+[![MySQL](https://img.shields.io/badge/MySQL-8.4-4479a1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/)
 
-## Projects
+A portfolio of software projects covering web-based management systems, Android development, desktop applications, and data structures.
 
 | Project                                             | Overview                                                                                         | Technologies  |
 | --------------------------------------------------- | ------------------------------------------------------------------------------------------------ | ------------- |
