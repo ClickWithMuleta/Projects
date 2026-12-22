@@ -41,3 +41,9 @@ Projects/
 ## Technologies
 
 The projects in this repository use Java, PHP, C++, Android, and MySQL. Each project has its own structure and requirements.
+
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](https://opensource.org/licenses/MIT) file for details.
